@@ -1,0 +1,23 @@
+body {
+    background-image: url(dick-images/280bfa574dadb0927ca5056d9fa89dee.jpg);
+    background-size: cover;
+    margin: 0;
+}
+#clock-container {
+    top: 40px;
+    position: absolute;
+    right: 220px;
+}
+
+#clock {
+    padding: 10px 15px;
+    font-family: monospace;
+    font-size: 6.5rem;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    backdrop-filter: blur(5px);
+    background-color: hsl(0deg 0% 0% / 25%);
+    width: 100%;
+    border-radius: 50px;
+}
